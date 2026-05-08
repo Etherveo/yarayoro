@@ -1,0 +1,76 @@
+{
+  "global": {
+    "rewardBonus": 0
+  },
+  "groups": {
+    "120363152474330858@g.us": {
+      "mode": "easy",
+      "access": "public",
+      "filters": {
+        "season": "all",
+        "year": "all",
+        "genre": "all",
+        "theme": "normal",
+        "type": "all"
+      }
+    },
+    "628983127168-1597060655@g.us": {
+      "mode": "easy",
+      "access": "public",
+      "filters": {
+        "season": "all",
+        "year": 2019,
+        "genre": [
+          "Mecha"
+        ],
+        "theme": "normal",
+        "type": "movie"
+      }
+    },
+    "120363209795582619@g.us": {
+      "mode": "easy",
+      "access": "public",
+      "filters": {
+        "season": "all",
+        "year": "all",
+        "genre": "all",
+        "theme": "normal",
+        "type": "all"
+      }
+    },
+    "120363408674023894@g.us": {
+      "mode": "easy",
+      "access": "public",
+      "filters": {
+        "season": "all",
+        "year": "all",
+        "genre": "all",
+        "theme": "normal",
+        "type": "all"
+      }
+    },
+    "120363326740409681@g.us": {
+      "mode": "easy",
+      "access": "public",
+      "filters": {
+        "season": "all",
+        "year": "all",
+        "genre": "all",
+        "theme": "hentai",
+        "type": "all"
+      }
+    },
+    "120363027117842341@g.us": {
+      "mode": "easy",
+      "access": "public",
+      "filters": {
+        "season": "all",
+        "year": "all",
+        "genre": "all",
+        "theme": "normal",
+        "type": "all"
+      }
+    }
+  },
+  "sessions": {}
+}

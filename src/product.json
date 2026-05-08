@@ -1,0 +1,45 @@
+{
+  "120363274294541159@g.us": [
+    {
+      "judul": "ponta",
+      "isi": "hahaha",
+      "gambar": null
+    },
+    {
+      "judul": "ha",
+      "isi": "oke"
+    },
+    {
+      "judul": "panel",
+      "isi": "ponta",
+      "imageUrl": "https://files.catbox.moe/bao7pw.jpg",
+      "imagePath": "src/product/panel.png"
+    },
+    {
+      "judul": "pet",
+      "isi": "tes",
+      "imageUrl": null,
+      "imagePath": null
+    }
+  ],
+  "120363325353989713@g.us": [
+    {
+      "judul": "ayam",
+      "isi": "oke"
+    },
+    {
+      "judul": "p",
+      "isi": "seblak"
+    },
+    {
+      "judul": "tes",
+      "isi": "=¢×>\n\nhaha"
+    },
+    {
+      "judul": "awan",
+      "isi": "tes",
+      "imageUrl": "https://files.catbox.moe/diae4i.jpg",
+      "imagePath": "src/product/awan.png"
+    }
+  ]
+}

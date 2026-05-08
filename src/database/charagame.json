@@ -1,0 +1,30 @@
+{
+  "config": {
+    "120363408674023894@g.us": {
+      "active": false,
+      "default": true,
+      "limit": 5000
+    }
+  },
+  "users": {
+    "6282348181097@s.whatsapp.net": {
+      "claimed": [
+        "141582",
+        "111341"
+      ],
+      "pasangan": ""
+    }
+  },
+  "claims": {
+    "111341": {
+      "sender": "6282348181097@s.whatsapp.net",
+      "groupId": "120363408674023894@g.us",
+      "claimedAt": 1774611808224
+    },
+    "141582": {
+      "sender": "6282348181097@s.whatsapp.net",
+      "groupId": "120363408674023894@g.us",
+      "claimedAt": 1774457537042
+    }
+  }
+}

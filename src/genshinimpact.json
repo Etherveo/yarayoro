@@ -1,0 +1,1117 @@
+{
+  "6283857182374@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 60,
+      "gold": 14691,
+      "hp": 120,
+      "maxHp": 120,
+      "atk": 65,
+      "def": 20,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-04-15",
+      "lastRegen": 1744716303577,
+      "timezone": "WIB",
+      "lastQuest": "2025-04-15",
+      "equippedWeapon": {
+        "name": "Excalibur",
+        "atk": 30,
+        "def": 10
+      },
+      "inventory": [
+        {
+          "name": "Excalibur",
+          "atk": 30,
+          "def": 10
+        }
+      ],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        },
+        {
+          "name": "Thoma",
+          "hp": 90,
+          "maxHp": 90,
+          "atk": 21,
+          "def": 9,
+          "skill": "Blazing Blessing"
+        },
+        {
+          "name": "Lyney",
+          "hp": 95,
+          "maxHp": 95,
+          "atk": 25,
+          "def": 7,
+          "skill": "Prop Arrow"
+        },
+        {
+          "name": "Dehya",
+          "hp": 110,
+          "maxHp": 110,
+          "atk": 23,
+          "def": 11,
+          "skill": "Molten Inferno"
+        },
+        {
+          "name": "Xinyan",
+          "hp": 100,
+          "maxHp": 100,
+          "atk": 22,
+          "def": 9,
+          "skill": "Sweeping Fervor"
+        },
+        {
+          "name": "Klee",
+          "hp": 90,
+          "maxHp": 90,
+          "atk": 20,
+          "def": 7,
+          "skill": "Jumpy Dumpty"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "4/15/2025, 6:25:03 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6281238442691@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 9,
+      "gold": 76,
+      "hp": 120,
+      "maxHp": 120,
+      "atk": 25,
+      "def": 10,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-04-20",
+      "lastRegen": 1745157276024,
+      "timezone": "WITA",
+      "lastQuest": "2025-04-20",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "4/20/2025, 2:54:36 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "62882003561832@s.whatsapp.net": {
+    "rpg": {
+      "hero": "electro",
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 115,
+      "maxHp": 115,
+      "atk": 28,
+      "def": 9,
+      "skills": [
+        "Transcendence: Baleful Omen"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1744720628756,
+      "timezone": "WIB",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Raiden Shogun",
+          "hp": 115,
+          "maxHp": 115,
+          "atk": 28,
+          "def": 9,
+          "skill": "Transcendence: Baleful Omen"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Raiden Shogun",
+        "hp": 115,
+        "maxHp": 115,
+        "atk": 28,
+        "def": 9,
+        "skill": "Transcendence: Baleful Omen"
+      },
+      "createdAt": "4/15/2025, 7:37:08 PM"
+    }
+  },
+  "6285794161086@s.whatsapp.net": {
+    "rpg": {
+      "hero": "electro",
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 115,
+      "maxHp": 115,
+      "atk": 28,
+      "def": 9,
+      "skills": [
+        "Transcendence: Baleful Omen"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1744721423505,
+      "timezone": "WIB",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Raiden Shogun",
+          "hp": 115,
+          "maxHp": 115,
+          "atk": 28,
+          "def": 9,
+          "skill": "Transcendence: Baleful Omen"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Raiden Shogun",
+        "hp": 115,
+        "maxHp": 115,
+        "atk": 28,
+        "def": 9,
+        "skill": "Transcendence: Baleful Omen"
+      },
+      "createdAt": "4/15/2025, 7:50:23 PM"
+    }
+  },
+  "6283122108996@s.whatsapp.net": {
+    "rpg": {
+      "hero": "electro",
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 90,
+      "maxHp": 90,
+      "atk": 23,
+      "def": 7,
+      "skills": [
+        "Yakan Evocation: Sesshou Sakura"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1744722678939,
+      "timezone": "WITA",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Yae Miko",
+          "hp": 90,
+          "maxHp": 90,
+          "atk": 23,
+          "def": 7,
+          "skill": "Yakan Evocation: Sesshou Sakura"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Yae Miko",
+        "hp": 90,
+        "maxHp": 90,
+        "atk": 23,
+        "def": 7,
+        "skill": "Yakan Evocation: Sesshou Sakura"
+      },
+      "createdAt": "4/15/2025, 2:11:18 PM"
+    }
+  },
+  "6285642625255@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1744727254622,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "62882001438349@s.whatsapp.net": {
+    "rpg": {
+      "hero": "electro",
+      "level": 1,
+      "xp": 25,
+      "gold": 125,
+      "hp": 115,
+      "maxHp": 115,
+      "atk": 28,
+      "def": 9,
+      "skills": [
+        "Transcendence: Baleful Omen"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1744733740883,
+      "timezone": "WIB",
+      "lastQuest": "2025-04-15",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Raiden Shogun",
+          "hp": 115,
+          "maxHp": 115,
+          "atk": 28,
+          "def": 9,
+          "skill": "Transcendence: Baleful Omen"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Raiden Shogun",
+        "hp": 115,
+        "maxHp": 115,
+        "atk": 28,
+        "def": 9,
+        "skill": "Transcendence: Baleful Omen"
+      },
+      "createdAt": "4/15/2025, 11:15:40 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6283849737975@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1744777501398,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "62882006341961@s.whatsapp.net": {
+    "rpg": {
+      "hero": "hydro",
+      "level": 2,
+      "xp": 32,
+      "gold": 251,
+      "hp": 135,
+      "maxHp": 135,
+      "atk": 40,
+      "def": 13,
+      "skills": [
+        "O Tides, I Have Returned"
+      ],
+      "allSkills": [],
+      "dungeonWins": 2,
+      "lastDungeon": "2025-04-20",
+      "lastRegen": 1745118059537,
+      "timezone": "WIB",
+      "lastQuest": "2025-04-20",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Neuvillette",
+          "hp": 115,
+          "maxHp": 115,
+          "atk": 25,
+          "def": 10,
+          "skill": "O Tides, I Have Returned"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Neuvillette",
+        "hp": 115,
+        "maxHp": 115,
+        "atk": 25,
+        "def": 10,
+        "skill": "O Tides, I Have Returned"
+      },
+      "createdAt": "4/17/2025, 11:55:02 AM",
+      "isQuestConfirmed": false
+    }
+  },
+  "639810811796@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1745141984931,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6285184611074@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1745142020446,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6283852512170@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1745599042152,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6282348181097@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1746345960632,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "639483849927@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1746931591262,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6282163504530@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 65,
+      "gold": 29,
+      "hp": 120,
+      "maxHp": 120,
+      "atk": 35,
+      "def": 10,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 2,
+      "lastDungeon": "2025-05-29",
+      "lastRegen": 1747194859111,
+      "timezone": "WIB",
+      "lastQuest": "2025-05-29",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "5/14/2025, 10:54:19 AM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6285343721568@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 0,
+      "gold": 71,
+      "hp": 120,
+      "maxHp": 120,
+      "atk": 25,
+      "def": 10,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1747225976678,
+      "timezone": "WIT",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "5/14/2025, 9:32:56 PM"
+    }
+  },
+  "6285927714119@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1747254426296,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6283841385575@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1747294999071,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6285706338628@s.whatsapp.net": {
+    "rpg": {
+      "hero": "dendro",
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 90,
+      "maxHp": 90,
+      "atk": 20,
+      "def": 7,
+      "skills": [
+        "Illusory Heart"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1748067071834,
+      "timezone": "WIB",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Nahida",
+          "hp": 90,
+          "maxHp": 90,
+          "atk": 20,
+          "def": 7,
+          "skill": "Illusory Heart"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Nahida",
+        "hp": 90,
+        "maxHp": 90,
+        "atk": 20,
+        "def": 7,
+        "skill": "Illusory Heart"
+      },
+      "createdAt": "5/24/2025, 1:11:11 PM"
+    }
+  },
+  "6285697858815@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 15,
+      "gold": 109,
+      "hp": 119,
+      "maxHp": 120,
+      "atk": 25,
+      "def": 10,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-06-10",
+      "lastRegen": 1749526744312,
+      "timezone": "WIB",
+      "lastQuest": "2025-06-10",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "6/10/2025, 10:39:04 AM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6285874167868@s.whatsapp.net": {
+    "rpg": {
+      "hero": "electro",
+      "level": 1,
+      "xp": 0,
+      "gold": 70,
+      "hp": 115,
+      "maxHp": 115,
+      "atk": 28,
+      "def": 9,
+      "skills": [
+        "Transcendence: Baleful Omen"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1749526850054,
+      "timezone": "WIB",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Raiden Shogun",
+          "hp": 115,
+          "maxHp": 115,
+          "atk": 28,
+          "def": 9,
+          "skill": "Transcendence: Baleful Omen"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Raiden Shogun",
+        "hp": 115,
+        "maxHp": 115,
+        "atk": 28,
+        "def": 9,
+        "skill": "Transcendence: Baleful Omen"
+      },
+      "createdAt": "6/10/2025, 10:40:50 AM"
+    }
+  },
+  "62895414397022@s.whatsapp.net": {
+    "rpg": {
+      "hero": "cryo",
+      "level": 1,
+      "xp": 44,
+      "gold": 25,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 35,
+      "def": 8,
+      "skills": [
+        "Kamui: Senkai"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-06-12",
+      "lastRegen": 1749708564133,
+      "timezone": "WIB",
+      "lastQuest": "2025-06-12",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Ayaka",
+          "hp": 100,
+          "maxHp": 100,
+          "atk": 25,
+          "def": 8,
+          "skill": "Kamui: Senkai"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Ayaka",
+        "hp": 100,
+        "maxHp": 100,
+        "atk": 25,
+        "def": 8,
+        "skill": "Kamui: Senkai"
+      },
+      "createdAt": "6/12/2025, 1:09:24 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6288287616569@s.whatsapp.net": {
+    "rpg": {
+      "hero": "cryo",
+      "level": 1,
+      "xp": 56,
+      "gold": 14,
+      "hp": 110,
+      "maxHp": 110,
+      "atk": 27,
+      "def": 10,
+      "skills": [
+        "Icetide Vortex"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-06-12",
+      "lastRegen": 1749709094998,
+      "timezone": "WIB",
+      "lastQuest": "2025-06-12",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Eula",
+          "hp": 110,
+          "maxHp": 110,
+          "atk": 27,
+          "def": 10,
+          "skill": "Icetide Vortex"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Eula",
+        "hp": 110,
+        "maxHp": 110,
+        "atk": 27,
+        "def": 10,
+        "skill": "Icetide Vortex"
+      },
+      "createdAt": "6/12/2025, 1:18:14 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6283877390085@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 57,
+      "gold": 72,
+      "hp": 120,
+      "maxHp": 120,
+      "atk": 30,
+      "def": 10,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-06-28",
+      "lastRegen": 1751087314078,
+      "timezone": "WITA",
+      "lastQuest": "2025-06-28",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "6/28/2025, 12:08:34 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6281353883431@s.whatsapp.net": {
+    "rpg": {
+      "hero": "cryo",
+      "level": 1,
+      "xp": 68,
+      "gold": 26,
+      "hp": 110,
+      "maxHp": 110,
+      "atk": 27,
+      "def": 10,
+      "skills": [
+        "Icetide Vortex"
+      ],
+      "allSkills": [],
+      "dungeonWins": 1,
+      "lastDungeon": "2025-07-06",
+      "lastRegen": 1751794522704,
+      "timezone": "WITA",
+      "lastQuest": "2025-07-07",
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Eula",
+          "hp": 110,
+          "maxHp": 110,
+          "atk": 27,
+          "def": 10,
+          "skill": "Icetide Vortex"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Eula",
+        "hp": 110,
+        "maxHp": 110,
+        "atk": 27,
+        "def": 10,
+        "skill": "Icetide Vortex"
+      },
+      "createdAt": "7/6/2025, 4:35:22 PM",
+      "isQuestConfirmed": false
+    }
+  },
+  "6285172175353@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1752002715351,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6289606232233@s.whatsapp.net": {
+    "rpg": {
+      "hero": "pyro",
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 120,
+      "maxHp": 120,
+      "atk": 25,
+      "def": 10,
+      "skills": [
+        "Searing Onslaught"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1752002937870,
+      "timezone": "WIB",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Diluc",
+          "hp": 120,
+          "maxHp": 120,
+          "atk": 25,
+          "def": 10,
+          "skill": "Searing Onslaught"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Diluc",
+        "hp": 120,
+        "maxHp": 120,
+        "atk": 25,
+        "def": 10,
+        "skill": "Searing Onslaught"
+      },
+      "createdAt": "7/9/2025, 2:28:57 AM"
+    }
+  },
+  "62881010933717@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1752126564598,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "62895338282900@s.whatsapp.net": {
+    "rpg": {
+      "hero": "dendro",
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 105,
+      "maxHp": 105,
+      "atk": 25,
+      "def": 9,
+      "skills": [
+        "Universality: An Elaboration on Form"
+      ],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1752126685203,
+      "timezone": "WIT",
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [
+        {
+          "name": "Alhaitham",
+          "hp": 105,
+          "maxHp": 105,
+          "atk": 25,
+          "def": 9,
+          "skill": "Universality: An Elaboration on Form"
+        }
+      ],
+      "activeCharacter": {
+        "name": "Alhaitham",
+        "hp": 105,
+        "maxHp": 105,
+        "atk": 25,
+        "def": 9,
+        "skill": "Universality: An Elaboration on Form"
+      },
+      "createdAt": "7/10/2025, 2:51:25 PM"
+    }
+  },
+  "6285760710060@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1760856752029,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  },
+  "6283844393789@s.whatsapp.net": {
+    "rpg": {
+      "hero": null,
+      "level": 1,
+      "xp": 0,
+      "gold": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "atk": 10,
+      "def": 5,
+      "skills": [],
+      "allSkills": [],
+      "dungeonWins": 0,
+      "lastDungeon": null,
+      "lastRegen": 1764861308144,
+      "timezone": null,
+      "lastQuest": null,
+      "equippedWeapon": null,
+      "inventory": [],
+      "characters": [],
+      "activeCharacter": null
+    }
+  }
+}

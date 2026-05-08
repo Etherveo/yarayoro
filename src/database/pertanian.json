@@ -1,0 +1,20 @@
+{
+  "seeds": {
+    "padi": 13,
+    "jagung": 16,
+    "buah": 10,
+    "cabai": 14,
+    "tomat": 14,
+    "kentang": 8,
+    "stroberi": 12,
+    "anggur": 11,
+    "kopi": 6,
+    "tebu": 5,
+    "gandum": 11,
+    "kedelai": 14,
+    "bunga": 17,
+    "jamur": 15,
+    "sayuran": 8
+  },
+  "lastRestock": 1771805581626
+}

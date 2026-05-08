@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2025-12-07T04:09:48.416Z",
+    "volumeFile": "Vol-0.json",
+    "reason": "INITIAL_CREATION",
+    "chapterID": 1,
+    "chapterTitle": "Prolog: Karawo Pahangga",
+    "author": "Sailox",
+    "githubUrl": "https://github.com/Etherveo/magibase/blob/main/TM-Chapter/Vol-0.json"
+  },
+  {
+    "timestamp": "2025-12-07T16:49:35.613Z",
+    "volumeFile": "Vol-0.json",
+    "reason": "Editing Penulis from cetjipiti to ChatGPT",
+    "chapterID": 1,
+    "chapterTitle": "Prolog: Karawo Pahangga",
+    "author": "cetjipiti",
+    "githubUrl": "https://github.com/Etherveo/magibase/blob/main/TM-Chapter/Vol-0.json"
+  },
+  {
+    "timestamp": "2026-01-15T12:27:04.216Z",
+    "volumeFile": "Vol-0.json",
+    "reason": "Deleting Vol-0.json content field.",
+    "chapterID": "true",
+    "chapterTitle": "Unknown: Detected file deleting.",
+    "author": "Unknown: Detected file deleting.",
+    "githubUrl": "https://github.com/Etherveo/magibase/blob/main/TM-Chapter/Vol-0.json"
+  }
+]
